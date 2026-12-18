@@ -1,15 +1,12 @@
 <div align="center">
 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=arXiv:2026.posedcodger%20[cs.CR]&fontSize=32&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Riccardo%20Dorigo%20%7C%20Cybersecurity%20Student%20%40%20ITS%20Alto%20Adriatico&descSize=16&descAlignY=60" width="100%" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=posedcodger&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Riccardo%20Dorigo%20%7C%20Cybersecurity%20Student%20%40%20ITS%20Alto%20Adriatico&descSize=16&descAlignY=62" width="100%" />
 
 <a href="https://github.com/posedcodger">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=%3E+initializing+lab_environment.sh...;%3E+focus%3A+Cybersecurity+%7C+Networking+%7C+OSINT+%7C+Embedded;%3E+status%3A+exploring+systems+under+the+hood" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=%3E+focus%3A+Cybersecurity+%7C+Networking+%7C+OSINT+%7C+Embedded" alt="Typing SVG" />
 </a>
 
 <br/>
-
 
 <p>
   <a href="https://tryhackme.com/p/posed">
@@ -32,7 +29,7 @@ Hi, I'm **Riccardo**, a Cybersecurity student at **ITS Alto Adriatico** in Italy
 I use this GitHub profile as a personal lab notebook to document what I learn—from networking and system administration to OSINT, web development, and hardware tinkering.
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=2500&pause=400&color=3FB950&center=true&vCenter=true&width=650&height=30&lines=01001100+01000001+01000010+%7C%7C+%5B+TELEMETRY+ONLINE+%5D+%7C%7C+0x50+0x4F+0x53+0x45+0x44" alt="Binary Telemetry" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=1000&color=3FB950&center=true&vCenter=true&width=450&height=30&lines=01100001+01110101+01110010+01100001" alt="Binary Aura" />
 </div>
 
 ---
@@ -55,22 +52,14 @@ I use this GitHub profile as a personal lab notebook to document what I learn—
 
 ---
 
-## 3. Featured Experiments
-
-| ID | Project | Domain | Description |
-| :--- | :--- | :--- | :--- |
-| **`EXP-01`** | [**tim-hub-dga4132-root-guide**](https://github.com/posedcodger/tim-hub-dga4132-root-guide) | `Embedded / Firmware` | Step-by-step documentation for gaining root access on the TIM HUB DGA4132 starting from firmware `2.4.5`. |
-| **`EXP-02`** | [**Sentinel--vault**](https://github.com/posedcodger/Sentinel--vault) | `Security / Web` | Security-focused web interface and vault prototype. |
-
----
 
 ## 4. Credentials & Certifications
 
 A selection of courses and certifications completed across cybersecurity, intelligence, and infrastructure:
 
-* **Cybersecurity & Network Defense:** Fortinet Certified Associate Cybersecurity, Fortinet NSE 3, FortiGate 7.6 Operator, OPSWAT ICIP, AttackIQ MITRE ATT&CK v13.
-* **OSINT & OpSec:** DCSA Counterintelligence Awareness & Reporting, Red Team Leaders OpSec & Anonymity, Amnesty International Open Source Investigations (Lv. 1 & 2).
-* **Systems & Foundations:** Cisco Networking Basics, IBM Cybersecurity Fundamentals & Hardware Troubleshooting.
+- **Cybersecurity & Network Defense:** Fortinet Certified Associate Cybersecurity, Fortinet NSE 3, FortiGate 7.6 Operator, OPSWAT ICIP, AttackIQ MITRE ATT&CK v13.
+- **OSINT & OpSec:** DCSA Counterintelligence Awareness & Reporting, Red Team Leaders OpSec & Anonymity, Amnesty International Open Source Investigations (Lv. 1 & 2).
+- **Systems & Foundations:** Cisco Networking Basics, IBM Cybersecurity Fundamentals & Hardware Troubleshooting.
 
 <details>
 <summary><b>Click to expand full certification log (16)</b></summary>
@@ -98,4 +87,3 @@ A selection of courses and certifications completed across cybersecurity, intell
 </details>
 
 ---
-
