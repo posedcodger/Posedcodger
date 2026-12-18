@@ -100,14 +100,7 @@ A selection of courses and certifications completed across cybersecurity, intell
 
 ---
 
-## 5. Telemetry & Live Stats
-
 <div align="center">
-
-<!-- TryHackMe Live Badge -->
-<a href="https://tryhackme.com/p/posed">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/posed.png" alt="TryHackMe Badge" />
-</a>
 
 <br/><br/>
 
