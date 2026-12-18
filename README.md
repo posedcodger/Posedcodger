@@ -9,11 +9,11 @@
 <br/>
 
 <p>
-  <a href="https://www.linkedin.com/in/TUO-PROFILO-LINKEDIN">
+  <a href="https://www.linkedin.com/in/riccardo-dorigo-80630b391">
     <img src="https://img.shields.io/badge/LinkedIn-Riccardo%20Dorigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://discord.com/users/TUO-ID-DISCORD">
-    <img src="https://img.shields.io/badge/Discord-TUO__NICK-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  <a href="https://discord.com/users/posed_">
+    <img src="https://img.shields.io/badge/Discord-posed_-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
   <a href="https://tryhackme.com/p/posed">
     <img src="https://img.shields.io/badge/TryHackMe-posed-212C42?style=for-the-badge&logo=tryhackme&logoColor=88cc14" alt="TryHackMe" />
@@ -21,7 +21,6 @@
   <a href="https://github.com/posedcodger">
     <img src="https://img.shields.io/badge/GitHub-posedcodger-181717?style=for-the-badge&logo=github&logoColor=58a6ff" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=posedcodger&style=for-the-badge&color=1f6feb&label=LAB+VISITS" alt="Profile Views" />
 </p>
 
 </div>
