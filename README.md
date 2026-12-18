@@ -9,6 +9,12 @@
 <br/>
 
 <p>
+  <a href="https://www.linkedin.com/in/TUO-PROFILO-LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-Riccardo%20Dorigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://discord.com/users/TUO-ID-DISCORD">
+    <img src="https://img.shields.io/badge/Discord-TUO__NICK-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
   <a href="https://tryhackme.com/p/posed">
     <img src="https://img.shields.io/badge/TryHackMe-posed-212C42?style=for-the-badge&logo=tryhackme&logoColor=88cc14" alt="TryHackMe" />
   </a>
@@ -26,7 +32,7 @@
 
 Hi, I'm **Riccardo**, a Cybersecurity student at **ITS Alto Adriatico** in Italy.
 
-I use this GitHub profile as a personal lab notebook to document what I learn—from networking and system administration to OSINT, web development, and hardware tinkering.
+I use this GitHub profile as a personal lab notebook to document what I learn from networking and system administration to OSINT, web development, and hardware tinkering.
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=1000&color=3FB950&center=true&vCenter=true&width=450&height=30&lines=01100001+01110101+01110010+01100001" alt="Binary Aura" />
@@ -52,8 +58,7 @@ I use this GitHub profile as a personal lab notebook to document what I learn—
 
 ---
 
-
-## 4. Credentials & Certifications
+## 3. Credentials & Certifications
 
 A selection of courses and certifications completed across cybersecurity, intelligence, and infrastructure:
 
