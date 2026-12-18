@@ -27,10 +27,9 @@
 
 ## 1. Abstract
 
-Hi, I'm **Riccardo** (aka *Posed*), a Cybersecurity student at **ITS Alto Adriatico** in Italy.
+Hi, I'm **Riccardo**, a Cybersecurity student at **ITS Alto Adriatico** in Italy.
 
-I use this GitHub profile as a personal lab notebook to document what I learn—from networking and system administration to OSINT, web development, and hardware tinkering. I enjoy understanding how systems work under the hood and continuously expanding my technical toolkit.
-
+I use this GitHub profile as a personal lab notebook to document what I learn—from networking and system administration to OSINT, web development, and hardware tinkering.
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=2500&pause=400&color=3FB950&center=true&vCenter=true&width=650&height=30&lines=01001100+01000001+01000010+%7C%7C+%5B+TELEMETRY+ONLINE+%5D+%7C%7C+0x50+0x4F+0x53+0x45+0x44" alt="Binary Telemetry" />
