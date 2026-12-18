@@ -100,22 +100,3 @@ A selection of courses and certifications completed across cybersecurity, intell
 
 ---
 
-<div align="center">
-
-<br/><br/>
-
-<!-- GitHub Stats & Top Languages -->
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=posedcodger&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="GitHub Stats" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=posedcodger&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top Languages" />
-
-<br/><br/>
-
-<!-- Live Oscilloscope-style Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=posedcodger&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true&custom_title=Commit%20Telemetry%20Waveform" width="95%" alt="Activity Graph" />
-
-<br/><br/>
-
-<!-- Animated Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=100&section=footer" width="100%" />
-
-</div>
