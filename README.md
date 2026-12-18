@@ -6,3 +6,6 @@
 - 📫 How to reach me: **℘✺ṧḙᖱ#3095 (discord)**
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/I3I81QTKVB)
 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=posedcodger&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+
